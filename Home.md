@@ -3,7 +3,7 @@
 * Update the app in as few commands as possible. Even if it's one command that runs a bunch of other commands, that meta commmand serves as documentation
 
 ### models.py
-* If you're using Django, bend your data to the ORM, not the ORM to the data. Less custom code and fewer queries.
+* If you're using Django, bend your data to the ORM, not the ORM to the data. Less custom code and fewer queries. `.annotate` and `.aggregate` can be very useful, just make sure you have the right `.order_by` set.
 * Make your models resemble the CSV. This is for readability. Even if your fields match the headings of the CSV, document with a comment above each model field the name of the csv field this data came from.
 * Group fields together. Fields from the csv stay together, denormalized data together. Keep them partitioned in the source code.
 * Store the raw data in the model. I store them as a json blob. But *I don't use JSONField* because it's impossible to pass the raw JSON out if you want to let some JavaScript consume it later. There's often some useful data hidden in there that's not represented in your model (unless you captured every single field). If you do a big data migration, you might be able to do it from this field instead of going back to the original csvs. And it also helps you keep your data accountable and traceable.
