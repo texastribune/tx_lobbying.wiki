@@ -1,4 +1,4 @@
-Lessons learned from previous apps:
+# Lessons learned from previous apps
 
 * Update the app in as few commands as possible. Even if it's one command that runs a bunch of other commands, that meta commmand serves as documentation
 
