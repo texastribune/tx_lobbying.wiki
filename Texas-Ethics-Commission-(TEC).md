@@ -8,6 +8,9 @@ When does it update?
 * 2014-10-23
 
 Registrations
+-------------
+
+http://www.ethics.state.tx.us/dfs/loblists.htm
 
 When does it update?
 
